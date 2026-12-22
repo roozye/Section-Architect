@@ -1,2 +1,2 @@
 # Section-Architect
-Adobe Insdesign Section/Chapter manager.
+Adobe Insdesign section/chapter manager.
