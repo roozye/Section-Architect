@@ -19,9 +19,8 @@ Section Architect is an ExtendScript (`.jsx`) utility for viewing and rearrangin
 
 ## Screenshot
 
-Add a screenshot at `assets/section-architect.png`, then uncomment this line:
-
 <!-- ![Section Architect panel](assets/section-architect.png) -->
+v0.4.4 overview
 
 ## Download and install
 
