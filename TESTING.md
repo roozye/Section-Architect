@@ -7,7 +7,7 @@ Status key: **Pass / Fail / Not tested**. A pass means visually and structurally
 ## Baseline
 - [ ] Open a document with several named sections and check document-order sorting.
 - [ ] Include unnamed sections and verify start/end/page count.
-- [ ] Include mixed Persian/Arabic/English titles and verify column readability.
+- [ ] Include mixed ME/English titles and verify column readability.
 - [ ] Test Jump, Refresh, Col Size persistence, and double-click Section Options (opens once).
 
 ## Reordering
